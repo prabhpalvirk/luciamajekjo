@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Before & After Gallery | Lucia Malejko Academy & Clinic</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-light">
+        <a href="index.html" class="logo">
+            <span class="logo-text">
+                <span class="logo-main">Lucia Malejko</span>
+                <span class="logo-sub">Academy &amp; Clinic</span>
+            </span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="training.html">Academy</a>
+            <a href="gallery.html">Gallery</a>
+            
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="hamburger"><div class="bar"></div><div class="bar"></div><div class="bar"></div></div>
+    </nav>
+
+    <header class="section-sm text-center" style="margin-top: 80px; background: var(--nude);">
+        <h1>Before & After Gallery</h1>
+        <p>Real results, real transformations.</p>
+    </header>
+
+    <section class="section container">
+        <div class="gallery-filters reveal">
+            <button class="filter-btn active" data-filter="all">All Work</button>
+            <button class="filter-btn" data-filter="brows">Brows</button>
+            <button class="filter-btn" data-filter="lips">Lips</button>
+            <button class="filter-btn" data-filter="skin">Skin</button>
+        </div>
+
+        <div class="gallery-grid reveal delay-1">
+            <div class="gallery-item" data-category="brows">
+                <img src="https://images.pexels.com/photos/3993444/pexels-photo-3993444.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Brows" data-filename="gallery-brows1.jpg">
+            </div>
+            <div class="gallery-item" data-category="lips">
+                <img src="https://images.pexels.com/photos/2080536/pexels-photo-2080536.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Lips" data-filename="gallery-lips1.jpg">
+            </div>
+            <div class="gallery-item" data-category="skin">
+                <img src="https://images.pexels.com/photos/3985304/pexels-photo-3985304.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Skin" data-filename="gallery-skin1.jpg">
+            </div>
+            </div>
+    </section>
+
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Enlarged gallery image">
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
